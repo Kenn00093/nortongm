@@ -16,7 +16,7 @@ DOMAIN = "https://nortongm.com"
 COMPANY = "NGM Holdings Inc"
 # Contact form: submissions are delivered to affiliates@nortongm.com via Web3Forms.
 FORM_ACTION = "https://api.web3forms.com/submit"
-FORM_KEY = "WEB3FORMS_ACCESS_KEY"  # replaced with the real key before launch
+FORM_KEY = "3af918a9-3cda-42aa-87e7-c849261ef058"  # Web3Forms public access key (affiliates@nortongm.com)
 ADDRESS_LINES = ["Casa 3, Villa Pedasía", "Pedasí, Los Santos", "Republic of Panama"]
 YEAR = datetime.date.today().year
 

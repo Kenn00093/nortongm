@@ -47,6 +47,14 @@ PORTFOLIO = [
                 "property projects in Panama.",
     },
     {
+        "group": "Home finishes",
+        "name": "Azuero Interiors",
+        "url": "https://azuerointeriors.com/",
+        "domain": "azuerointeriors.com",
+        "text": "Tile, natural stone, bathrooms, kitchens and doors for homes on Panama's Azuero "
+                "Peninsula. The region's ITALGRES distributor, with a showroom in Pedasí.",
+    },
+    {
         "group": "Moving abroad",
         "name": "Panama Expat Life",
         "url": "https://panamaexpatlife.com/",
@@ -146,7 +154,8 @@ page(
       <h2>Who we are</h2>
       <p>{COMPANY} is a privately held company based in Panama. We own and operate
       Panama Properties, a licensed real estate brokerage, Panama Capital Partners, our
-      real estate investment and development arm, and a growing group of
+      real estate investment and development arm, Azuero Interiors, a distributor of tile
+      and home finishes, and a growing group of
       independent travel and relocation guides read by people planning trips and moves
       to Panama, Paraguay and Japan.</p>
       <p>We build our businesses to keep, not to sell. Every site in the portfolio is
@@ -156,7 +165,7 @@ page(
     </div>
     <dl class="facts">
       <div><dt>Headquarters</dt><dd>Pedasí, Los Santos, Panama</dd></div>
-      <div><dt>Activities</dt><dd>Real estate brokerage and development, digital publishing</dd></div>
+      <div><dt>Activities</dt><dd>Real estate brokerage and development, home finishes, digital publishing</dd></div>
       <div><dt>Brands</dt><dd>{len(PORTFOLIO)} operating brands</dd></div>
       <div><dt>Markets</dt><dd>Panama, Paraguay, Japan</dd></div>
     </dl>
@@ -197,8 +206,8 @@ page(
 <section class="band">
   <div class="wrap narrow prose">
     <p class="lead">{COMPANY} is a privately held company based in Pedasí, on Panama's
-    Azuero Peninsula. It owns and operates businesses in two areas: real estate and
-    digital publishing.</p>
+    Azuero Peninsula. It owns and operates businesses in three areas: real estate, home
+    finishes and digital publishing.</p>
 
     <h2>Real estate</h2>
     <p>Through <a href="https://panama-properties.com/" rel="noopener" target="_blank">Panama Properties</a>,
@@ -207,6 +216,11 @@ page(
     buyers in North America and beyond.</p>
     <p>Through <a href="https://panamacapitalpartners.com/" rel="noopener" target="_blank">Panama Capital Partners</a>,
     the company invests in and develops real estate projects in Panama.</p>
+
+    <h2>Home finishes</h2>
+    <p>Through <a href="https://azuerointeriors.com/" rel="noopener" target="_blank">Azuero Interiors</a>,
+    the company distributes ITALGRES tile, stone, bathroom, kitchen and door products in Pedasí and
+    across the Azuero Peninsula.</p>
 
     <h2>Digital publishing</h2>
     <p>The company publishes independent guides for people travelling to or moving to

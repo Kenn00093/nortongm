@@ -257,15 +257,15 @@ page(
 
 # ---------------------------------------------------------------- Portfolio
 groups = []
-for g in ["Real estate", "Moving abroad", "Travel"]:
+for g in dict.fromkeys(p["group"] for p in PORTFOLIO):
     items = [p for p in PORTFOLIO if p["group"] == g]
     groups.append(f'<h2>{esc(g)}</h2>\n{portfolio_grid(items)}')
 
 page(
     "/portfolio/",
     "Portfolio | NGM Holdings Inc",
-    "The businesses and websites owned and operated by NGM Holdings Inc: Panama Properties "
-    "and travel and relocation guides for Panama, Paraguay and Japan.",
+    "The businesses and websites owned and operated by NGM Holdings Inc: Panama Properties, "
+    "Azuero Interiors and travel and relocation guides for Panama, Paraguay and Japan.",
     "Our portfolio",
     f"""
 <section class="band">
